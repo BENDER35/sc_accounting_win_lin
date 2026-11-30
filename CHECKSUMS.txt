@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+e799688f6e1065124f1e1230e59585c4207a6689ae49d23d6520a3606877afb5  sc_accounting_win_lin_v1.0.0.zip
+ac568e042b6c6ada62aa52299b899817701ca7a14a8615b8004c7a0e7deb2ba1  install_accounting.ps1
